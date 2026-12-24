@@ -47,7 +47,7 @@ The original deterministic-transfer pipeline, kept as the default `--engine` for
 
 ![retouch direction map](examples/retouch-map.png)
 
-*Top: original. Bottom: the retouch directions the pipeline targets — lid discoloration, under-eye brownness, tear-trough shadows, crepey texture, and eye whites. Each is corrected as a subtle, masked, texture-preserving edit, never a regeneration.*
+*Illustration, made with an AI image model. Top: before. Bottom: the retouch directions the pipeline targets — lid discoloration, under-eye brownness, tear-trough shadows, crepey texture, and eye whites. Each is corrected as a subtle, masked, texture-preserving edit, never a regeneration.*
 
 ### Why it stays real
 
